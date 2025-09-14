@@ -7,23 +7,31 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		66723A972C677B980001E554 /* FavouriteViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66723A962C677B980001E554 /* FavouriteViewController.swift */; };
+		66723A992C6789190001E554 /* FavImagesModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66723A982C6789190001E554 /* FavImagesModel.swift */; };
 		66E4A3B52C5D27FD00FF02C6 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66E4A3B42C5D27FD00FF02C6 /* AppDelegate.swift */; };
 		66E4A3B72C5D27FD00FF02C6 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66E4A3B62C5D27FD00FF02C6 /* SceneDelegate.swift */; };
-		66E4A3B92C5D27FD00FF02C6 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66E4A3B82C5D27FD00FF02C6 /* ViewController.swift */; };
+		66E4A3B92C5D27FD00FF02C6 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66E4A3B82C5D27FD00FF02C6 /* HomeViewController.swift */; };
 		66E4A3BC2C5D27FD00FF02C6 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 66E4A3BA2C5D27FD00FF02C6 /* Main.storyboard */; };
 		66E4A3BE2C5D280200FF02C6 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 66E4A3BD2C5D280200FF02C6 /* Assets.xcassets */; };
 		66E4A3C12C5D280200FF02C6 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 66E4A3BF2C5D280200FF02C6 /* LaunchScreen.storyboard */; };
+		66E4A3C92C5D2B7D00FF02C6 /* ImageModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66E4A3C82C5D2B7D00FF02C6 /* ImageModel.swift */; };
+		66E4A3D12C5F6B8700FF02C6 /* DetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66E4A3D02C5F6B8700FF02C6 /* DetailViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		66723A962C677B980001E554 /* FavouriteViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavouriteViewController.swift; sourceTree = "<group>"; };
+		66723A982C6789190001E554 /* FavImagesModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FavImagesModel.swift; sourceTree = "<group>"; };
 		66E4A3B12C5D27FD00FF02C6 /* Wallwapper-app.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Wallwapper-app.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		66E4A3B42C5D27FD00FF02C6 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		66E4A3B62C5D27FD00FF02C6 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		66E4A3B82C5D27FD00FF02C6 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		66E4A3B82C5D27FD00FF02C6 /* HomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
 		66E4A3BB2C5D27FD00FF02C6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		66E4A3BD2C5D280200FF02C6 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		66E4A3C02C5D280200FF02C6 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		66E4A3C22C5D280200FF02C6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		66E4A3C82C5D2B7D00FF02C6 /* ImageModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageModel.swift; sourceTree = "<group>"; };
+		66E4A3D02C5F6B8700FF02C6 /* DetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -37,9 +45,39 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		66723A932C610DF70001E554 /* AppDelegate */ = {
+			isa = PBXGroup;
+			children = (
+				66E4A3B42C5D27FD00FF02C6 /* AppDelegate.swift */,
+				66E4A3B62C5D27FD00FF02C6 /* SceneDelegate.swift */,
+			);
+			path = AppDelegate;
+			sourceTree = "<group>";
+		};
+		66723A942C610E200001E554 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				66E4A3B82C5D27FD00FF02C6 /* HomeViewController.swift */,
+				66E4A3D02C5F6B8700FF02C6 /* DetailViewController.swift */,
+				66723A962C677B980001E554 /* FavouriteViewController.swift */,
+				66E4A3C82C5D2B7D00FF02C6 /* ImageModel.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		66723A952C610EAF0001E554 /* Storybooard */ = {
+			isa = PBXGroup;
+			children = (
+				66E4A3BA2C5D27FD00FF02C6 /* Main.storyboard */,
+				66E4A3BF2C5D280200FF02C6 /* LaunchScreen.storyboard */,
+			);
+			path = Storybooard;
+			sourceTree = "<group>";
+		};
 		66E4A3A82C5D27FD00FF02C6 = {
 			isa = PBXGroup;
 			children = (
+				66723A982C6789190001E554 /* FavImagesModel.swift */,
 				66E4A3B32C5D27FD00FF02C6 /* Wallwapper-app */,
 				66E4A3B22C5D27FD00FF02C6 /* Products */,
 			);
@@ -56,12 +94,10 @@
 		66E4A3B32C5D27FD00FF02C6 /* Wallwapper-app */ = {
 			isa = PBXGroup;
 			children = (
-				66E4A3B42C5D27FD00FF02C6 /* AppDelegate.swift */,
-				66E4A3B62C5D27FD00FF02C6 /* SceneDelegate.swift */,
-				66E4A3B82C5D27FD00FF02C6 /* ViewController.swift */,
-				66E4A3BA2C5D27FD00FF02C6 /* Main.storyboard */,
+				66723A932C610DF70001E554 /* AppDelegate */,
+				66723A942C610E200001E554 /* Views */,
+				66723A952C610EAF0001E554 /* Storybooard */,
 				66E4A3BD2C5D280200FF02C6 /* Assets.xcassets */,
-				66E4A3BF2C5D280200FF02C6 /* LaunchScreen.storyboard */,
 				66E4A3C22C5D280200FF02C6 /* Info.plist */,
 			);
 			path = "Wallwapper-app";
@@ -138,9 +174,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				66E4A3B92C5D27FD00FF02C6 /* ViewController.swift in Sources */,
+				66723A992C6789190001E554 /* FavImagesModel.swift in Sources */,
+				66723A972C677B980001E554 /* FavouriteViewController.swift in Sources */,
+				66E4A3B92C5D27FD00FF02C6 /* HomeViewController.swift in Sources */,
 				66E4A3B52C5D27FD00FF02C6 /* AppDelegate.swift in Sources */,
+				66E4A3D12C5F6B8700FF02C6 /* DetailViewController.swift in Sources */,
 				66E4A3B72C5D27FD00FF02C6 /* SceneDelegate.swift in Sources */,
+				66E4A3C92C5D2B7D00FF02C6 /* ImageModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
